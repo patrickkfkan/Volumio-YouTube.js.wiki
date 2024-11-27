@@ -8,7 +8,9 @@ To access account-specific content, users can still pass cookies from the web br
 
 ## Obtaining the Cookie
 
-(Firefox was used for illustration, but you should be able to do it on other modern desktop browsers too):
+(Firefox was used for illustration, but you should be able to do it on other modern desktop browsers too)
+
+> For longer-lasting cookies, it is recommended that you do the following in a **fresh, private** browsing session. After obtaining the cookie, close the private browser immediately (but do not sign out of YouTube).
  
 - In a browser, sign into YouTube (or YouTube Music, doesn't matter), then hit F12 to bring up the Developer Tools.
 - Choose the Network tab.
